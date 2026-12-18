@@ -132,3 +132,5 @@ Frontend runs on `http://localhost:5173`.
 3. **2:00 – 3:15 (LangGraph 5-Tool Trace & QR Receipt):** Confirm submission -> walk through the live `PLAN -> TOOL_CALL -> OBSERVATION -> DECISION` trace (`land_registry_lookup_tool`, `duplicate_claim_check_tool`, `payout_calculator_tool`, `weather_alert_verification_tool`, `geo_timestamp_verification_tool`) and show the printable QR Claim Receipt Card + public `/track/:trackingId` page.
 4. **3:15 – 4:30 (Theme 6 — Escalation & Officer Queue):** Submit a `3.2`-acre severe cyclone claim (`> ₹10,000` cap) -> observe automatic escalation -> switch to `officer@kisanvaani.ai` in `/approvals`, inspect photo/GPS/transcript side-by-side, approve with a comment, and view the Admin Operations Dashboard (`/dashboard`) & Policy Settings (`/settings`).
 
+#   k i s s a n - v a n i  
+ 
