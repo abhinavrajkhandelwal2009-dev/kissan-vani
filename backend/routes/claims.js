@@ -208,7 +208,7 @@ router.post('/confirm', authenticateJWT, async (req, res, next) => {
         input.summary_english,
         input.summary_local_language,
         input.confidence_score,
-        input.extraction_warnings || [],
+        JSON.stringify(input.extraction_warnings || []),
         Boolean(input.submitted_by_helper),
         input.helper_name || null,
         input.photo_path || null,
